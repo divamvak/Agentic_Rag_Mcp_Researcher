@@ -1,0 +1,11 @@
+mcp
+langchain-anthropic
+langchain-mcp-adapters
+langgraph
+chromadb
+langchain-chroma
+langchain-text-splitters
+pypdf
+httpx
+python-dotenv
+langchain-tavily
